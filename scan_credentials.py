@@ -5,6 +5,8 @@ Zero-dependency standalone CLI tool to audit conversation history,
 SQLite databases, and log files for leaked secrets and credentials.
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import os

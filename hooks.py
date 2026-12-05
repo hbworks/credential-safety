@@ -1,4 +1,6 @@
 """Hook implementations for credential safety."""
+from __future__ import annotations
+
 import os
 import re
 import logging

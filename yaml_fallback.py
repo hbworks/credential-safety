@@ -1,5 +1,4 @@
 """Dependency-free YAML reading for the credential scanner.
-
 PyYAML is optional in the environments this plugin runs in (it is absent from the
 Hermes runtime Python), so the scanner needs a parser of its own. This module holds
 only pure functions: no I/O, no config knowledge, no logging, which keeps the
